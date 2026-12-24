@@ -1,0 +1,40 @@
+/* Colors: change them to match the design */
+body {
+  background-color: #14112b;
+  color: #ffffff;
+}
+
+.hero {
+  background-color: #2a1f5c;
+}
+
+.btn-main,
+.btn-main:hover {
+  background-color: #7b4dff;
+  color: #ffffff;
+}
+
+.game-card {
+  background-color: #221d45;
+  color: #ffffff;
+}
+
+.team-card {
+  background-color: #221d45;
+}
+
+/* Bonus: hover effect */
+.overlay {
+  background-color: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(6px);
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.team-card:hover .overlay {
+  opacity: 1;
+}
+
+.footer {
+  background-color: #0d0b1d;
+}
